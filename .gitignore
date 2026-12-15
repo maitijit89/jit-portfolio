@@ -9,10 +9,8 @@ build/
 
 # Environment variables
 .env
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
+.env.*
+!.env.example
 
 # IDE and editor files
 .vscode/
@@ -84,7 +82,9 @@ jspm_packages/
 .parcel-cache
 
 # Next.js build output
-.next
+.next/
+out/
+next-env.d.ts
 
 # Nuxt.js build / generate output
 .nuxt
@@ -96,7 +96,9 @@ jspm_packages/
 .out
 .storybook-out
 
-# Temporary folders
+# Temporary artifacts & local debug logs
+.manus-logs/
+*.tmp
 tmp/
 temp/
 
